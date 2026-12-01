@@ -1,0 +1,34 @@
+# Dependencies
+editor/node_modules/
+
+# Build output
+editor/dist/
+
+# Lockfile (large, machine-generated)
+uv.lock
+
+# Runtime output
+output/
+
+# README images (screenshots, not source code)
+_image/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Docker env (may contain secrets)
+docker/.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
